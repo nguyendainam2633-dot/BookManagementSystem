@@ -1,0 +1,5 @@
+B001, C01, Java Programming Basic, John Smith, 15.5, 20
+B002, C01, OOP with Java, David Lee, 22.0, 15
+B003, C02, IELTS Vocabulary, Mary Jane, 10.5, 30
+B004, C03, Startup Mindset, Peter Brown, 18.0, 12
+B005, C05, The Silent River, Anna White, 12.0, 25
